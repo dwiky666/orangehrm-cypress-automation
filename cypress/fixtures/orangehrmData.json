@@ -1,0 +1,11 @@
+{
+  "baseUrl": "https://opensource-demo.orangehrmlive.com",
+  "validUser": { "username": "Admin", "password": "admin123" },
+  "invalidUser": { "username": "InvalidUser_999", "password": "admin123" },
+  "invalidPassword": { "username": "Admin", "password": "admin12345" },
+  "directorySearch": {
+    "employeeHint": "a",
+    "jobTitle": "HR Manager",
+    "location": "Texas R&D"
+  }
+}
